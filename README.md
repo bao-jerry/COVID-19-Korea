@@ -1,6 +1,6 @@
 # DS4C: Data Science for COVID-19 in South Korea
 
-**Jerry Bao** · April 2026 · [View report (PDF)](main.pdf)
+**Jerry Bao** · April 2026
 
 ## 1 Introduction
 
