@@ -113,18 +113,18 @@ Consider the map of South Korea shown in [Figure 6](#figure-6).
 
 We create a kernel density estimation plot by projecting each infection report into UTM coordinates with a circular Gaussian kernel, then reprojecting the result back into longitude-latitude coordinates for map visualization. The result is given in [Figure 7](#figure-7).
 
-A qualitative eye test of [Figure 7](#figure-7) suggests 2 major infection hot-spots—Seoul and Daegu. Interestingly, despite Seoul being a more major population center, Daegu’s infection density seems to be significantly higher.
-
-### 3.2 Clustering Analysis with DBSCAN
-
-Because we are searching for infection hotspots, density-based clustering is a natural tool to use. We thus use the DBSCAN clustering method. We choose its tuning parameters based on interpretability—we will consider a point to be a core point in a cluster if there are 200 recorded infection cases within 30 kilometers of the point. Such a high infection density (within the given time window) suggests a pandemic hotzone.
-
 <a name="figure-7"></a>
 
 <p align="center">
   <a href="figures/07-infection-density.png"><img src="figures/07-infection-density.png" alt="Kernel density map of reported COVID-19 cases near Seoul and Daegu"></a><br>
   <strong>Figure 7:</strong> Kernel density estimate visualization
 </p>
+
+A qualitative eye test of [Figure 7](#figure-7) suggests 2 major infection hot-spots—Seoul and Daegu. Interestingly, despite Seoul being a more major population center, Daegu’s infection density seems to be significantly higher.
+
+### 3.2 Clustering Analysis with DBSCAN
+
+Because we are searching for infection hotspots, density-based clustering is a natural tool to use. We thus use the DBSCAN clustering method. We choose its tuning parameters based on interpretability—we will consider a point to be a core point in a cluster if there are 200 recorded infection cases within 30 kilometers of the point. Such a high infection density (within the given time window) suggests a pandemic hotzone.
 
 Running the DBSCAN algorithm returns the clustering visualization given in [Figure 8](#figure-8).
 
